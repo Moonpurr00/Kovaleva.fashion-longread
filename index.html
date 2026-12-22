@@ -99,56 +99,69 @@
 
 <!-- ХРОНОЛОГИЯ -->
 
-<section class="timeline-section section" id="timeline">
+<!-- FASHION TIMELINE -->
+<section class="timeline-section" id="timeline">
 
-    <div class="section-heading reveal">
-        <span class="section-label">FASHION THROUGH TIME</span>
-
-        <h2 class="section-title">Эпохи, изменившие моду</h2>
-
-        <p>
-            Выберите год, чтобы узнать о важных событиях
-            в истории великих модных домов.
-        </p>
+    <div class="timeline-heading">
+        <span class="section-label">A JOURNEY THROUGH TIME</span>
+        <h2>Эпохи, изменившие моду</h2>
+        <p>Зажми кружочек и перемещай его по временной линии.</p>
     </div>
 
-    <div class="timeline reveal">
+    <div class="timeline-interactive">
 
-        <button class="timeline-button active" data-year="1854">
-            1854
-        </button>
+        <div class="timeline-date-display">
+            <span>FASHION HISTORY</span>
+            <strong id="timelineDate">1850–1900</strong>
+        </div>
 
-        <button class="timeline-button" data-year="1910">
-            1910
-        </button>
+        <div class="timeline-slider-area">
+            <input
+                type="range"
+                id="fashionSlider"
+                min="0"
+                max="7"
+                step="1"
+                value="0"
+                aria-label="Выбрать эпоху в истории моды"
+            >
 
-        <button class="timeline-button" data-year="1913">
-            1913
-        </button>
+            <div class="timeline-milestones">
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+            </div>
+        </div>
 
-        <button class="timeline-button" data-year="1921">
-            1921
-        </button>
+        <div class="timeline-years">
+            <span>1850</span>
+            <span>1900</span>
+            <span>1920</span>
+            <span>1940</span>
+            <span>1960</span>
+            <span>1980</span>
+            <span>2000</span>
+            <span>2026</span>
+        </div>
 
-        <button class="timeline-button" data-year="1946">
-            1946
-        </button>
+        <div class="timeline-description" id="timelineDescription">
+            <span class="timeline-small-label">SELECTED PERIOD</span>
 
-        <button class="timeline-button" data-year="1947">
-            1947
-        </button>
+            <h3 id="timelineTitle">Рождение высокой моды</h3>
+
+            <p id="timelineText">
+                В Париже формируется индустрия высокой моды.
+                Чарльз Фредерик Уорт создаёт модели для индивидуальных
+                клиентов и меняет представление о работе дизайнера.
+            </p>
+        </div>
+
+        <div class="timeline-hint">
+            <span>←</span>
+            <p>Перемещай кружочек, чтобы путешествовать во времени</p>
+            <span>→</span>
+        </div>
 
     </div>
-
-    <div class="timeline-result reveal">
-        <span class="timeline-year" id="timelineYear">1854</span>
-
-        <p id="timelineDescription">
-            Луи Вюиттон открывает собственный магазин
-            дорожных сундуков в Париже.
-        </p>
-    </div>
-
 </section>
 
 
