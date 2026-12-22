@@ -1,4 +1,9 @@
+/* ПОДКЛЮЧЕНИЕ ШРИФТОВ */
+
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+
+
+/* ОБЩИЕ НАСТРОЙКИ */
 
 * {
     margin: 0;
@@ -8,6 +13,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 85px;
 }
 
 body {
@@ -16,6 +22,7 @@ body {
     font-family: 'Montserrat', sans-serif;
     line-height: 1.8;
 }
+
 
 /* МЕНЮ */
 
@@ -62,6 +69,7 @@ header {
 .nav-links a:hover {
     color: #a36c70;
 }
+
 
 /* ОБЛОЖКА */
 
@@ -121,6 +129,7 @@ header {
     color: #352323;
 }
 
+
 /* ОБЩИЕ ЗАГОЛОВКИ */
 
 .section-label {
@@ -137,6 +146,7 @@ h2 {
     font-weight: 500;
     line-height: 1.15;
 }
+
 
 /* ВСТУПЛЕНИЕ */
 
@@ -155,6 +165,7 @@ h2 {
     color: #6d625d;
     margin-bottom: 15px;
 }
+
 
 /* ХРОНОЛОГИЯ */
 
@@ -191,6 +202,13 @@ h2 {
     color: white;
 }
 
+.timeline-buttons button:focus-visible,
+.nav-links a:focus-visible,
+.hero-button:focus-visible {
+    outline: 2px solid #a36c70;
+    outline-offset: 4px;
+}
+
 .timeline-info {
     max-width: 650px;
     margin: 0 auto;
@@ -206,6 +224,7 @@ h2 {
 .timeline-info p {
     color: #625651;
 }
+
 
 /* СЕКЦИИ МОДНЫХ ДОМОВ */
 
@@ -230,6 +249,7 @@ h2 {
     width: 100%;
     height: 560px;
     object-fit: cover;
+    object-position: center;
 }
 
 .fashion-text {
@@ -256,6 +276,7 @@ h2 {
     margin-bottom: 15px;
 }
 
+
 /* ЗАКЛЮЧЕНИЕ */
 
 .conclusion {
@@ -273,6 +294,7 @@ h2 {
     color: #6d625d;
     margin-bottom: 15px;
 }
+
 
 /* ПОДВАЛ */
 
@@ -294,11 +316,40 @@ footer p {
     color: #c9b9ae;
 }
 
-/* АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНОВ */
+footer a {
+    color: #eee5dc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: #c99b9b;
+}
+
+
+/* АНИМАЦИЯ ПОЯВЛЕНИЯ БЛОКОВ */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* АДАПТАЦИЯ ДЛЯ ПЛАНШЕТОВ И ТЕЛЕФОНОВ */
 
 @media (max-width: 800px) {
+
     .navbar {
         flex-direction: column;
+        padding: 15px 5%;
     }
 
     .nav-links {
@@ -325,19 +376,87 @@ footer p {
     .hero {
         min-height: 75vh;
     }
+
+    .intro,
+    .conclusion {
+        padding: 75px 22px;
+    }
+
+    .timeline {
+        padding: 75px 20px;
+    }
 }
 
+
+/* АДАПТАЦИЯ ДЛЯ МАЛЕНЬКИХ ЭКРАНОВ */
+
 @media (max-width: 480px) {
+
+    .logo {
+        font-size: 13px;
+    }
+
+    .nav-links {
+        gap: 10px 14px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
     .fashion-image img {
         height: 320px;
     }
 
     .timeline-buttons button {
         padding: 10px 17px;
+        font-size: 12px;
+    }
+
+    .timeline-info h3 {
+        font-size: 43px;
+    }
+
+    .hero {
+        min-height: 70vh;
+        padding: 60px 18px;
     }
 
     .hero-subtitle {
         font-size: 10px;
         letter-spacing: 3px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-button {
+        padding: 12px 24px;
+        font-size: 12px;
+    }
+}
+
+
+/* УЧЁТ НАСТРОЙКИ УМЕНЬШЕННОЙ АНИМАЦИИ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
     }
 }
