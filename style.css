@@ -437,54 +437,26 @@ footer a:hover {
     }
 }
 
-/* ИНТЕРАКТИВНАЯ КАРТА СТОЛИЦ МОДЫ */
 
-.map-section {
-    padding: 100px 8%;
-    background: #eee7df;
-    text-align: center;
-}
+/* УЧЁТ НАСТРОЙКИ УМЕНЬШЕННОЙ АНИМАЦИИ */
 
-.map-heading {
-    max-width: 750px;
-    margin: 0 auto 40px;
-}
+@media (prefers-reduced-motion: reduce) {
 
-.map-heading h2 {
-    color: #57383a;
-    margin-bottom: 20px;
-}
-
-.map-heading p {
-    color: #6d625d;
-}
-
-#fashion-map-container {
-    width: 100%;
-    max-width: 1250px;
-    height: 500px;
-    margin: 0 auto;
-    border: 1px solid #e5ddd2;
-    z-index: 1;
-}
-
-.map-hint {
-    margin-top: 18px;
-    color: #8a7b72;
-    font-size: 12px;
-}
-
-.leaflet-popup-content {
-    font-family: 'Montserrat', sans-serif;
-    line-height: 1.7;
-}
-
-@media (max-width: 600px) {
-    .map-section {
-        padding: 70px 20px;
+    html {
+        scroll-behavior: auto;
     }
 
-    #fashion-map-container {
-        height: 350px;
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
     }
 }
