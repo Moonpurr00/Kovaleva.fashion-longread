@@ -1,19 +1,10 @@
-/* =====================================
-   FASHION ARCHIVE
-   GENERAL STYLES
-===================================== */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
 
 :root {
     --bg: #f7f5f0;
     --text: #252525;
     --muted: #77736e;
-
-    /* ОСНОВНЫЕ АКЦЕНТЫ */
     --accent: #9c8062;
-    --burgundy: #702d3d;
-    --burgundy-light: #a65b6b;
-    --burgundy-pale: #eadde0;
-
     --line: #ded9d0;
     --white: #ffffff;
 }
@@ -45,10 +36,7 @@ button {
     font: inherit;
 }
 
-
-/* =====================================
-   NAVIGATION
-===================================== */
+/* НАВИГАЦИЯ */
 
 .navbar {
     position: fixed;
@@ -56,38 +44,33 @@ button {
     left: 0;
     width: 100%;
     z-index: 1000;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
-
-    padding: 19px 6%;
-
-    background: rgba(247, 245, 240, 0.95);
+    padding: 20px 7%;
+    background: rgba(247, 245, 240, 0.94);
     backdrop-filter: blur(12px);
-
     border-bottom: 1px solid rgba(0, 0, 0, 0.06);
 }
 
 .logo {
     font-family: 'Cormorant Garamond', serif;
-    font-size: 25px;
+    font-size: 27px;
     font-weight: 700;
     letter-spacing: 3px;
-    white-space: nowrap;
 }
 
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 19px;
+    gap: 25px;
     list-style: none;
 }
 
 .nav-links a {
-    font-size: 9px;
+    font-size: 10px;
     font-weight: 600;
-    letter-spacing: 1px;
+    letter-spacing: 1.2px;
     text-transform: uppercase;
     transition: color 0.3s ease;
 }
@@ -96,32 +79,20 @@ button {
     color: var(--accent);
 }
 
-
-/* =====================================
-   HERO
-===================================== */
+/* ГЛАВНАЯ ОБЛОЖКА */
 
 .hero {
-    position: relative;
-
     min-height: 100vh;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     text-align: center;
-    padding: 120px 20px 90px;
-
-    color: var(--white);
-
+    padding: 120px 20px 60px;
     background:
-        linear-gradient(
-            rgba(0, 0, 0, 0.36),
-            rgba(0, 0, 0, 0.48)
-        ),
+        linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.4)),
         url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=2000&q=85')
         center/cover no-repeat;
+    color: var(--white);
 }
 
 .hero-content {
@@ -129,327 +100,196 @@ button {
 }
 
 .hero-subtitle {
-    margin-bottom: 25px;
-
     font-size: 11px;
     letter-spacing: 5px;
     text-transform: uppercase;
+    margin-bottom: 25px;
 }
 
 .hero h1 {
-    margin-bottom: 25px;
-
     font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(60px, 11vw, 125px);
+    font-size: clamp(55px, 10vw, 115px);
     font-weight: 400;
-    line-height: 0.9;
-    letter-spacing: 5px;
+    line-height: 0.95;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
 }
 
-.hero-content > p:last-of-type {
+.hero p {
     max-width: 600px;
     margin: 0 auto;
-
-    font-size: 12px;
-    line-height: 2;
+    font-size: 13px;
     letter-spacing: 1.5px;
+    line-height: 2;
 }
 
-.hero-button {
-    display: inline-block;
-    margin-top: 35px;
-    padding: 15px 28px;
-
-    border: 1px solid rgba(255, 255, 255, 0.8);
-
-    font-size: 10px;
-    font-weight: 600;
-    letter-spacing: 2px;
-
-    transition: all 0.3s ease;
-}
-
-.hero-button:hover {
-    background: var(--white);
-    color: var(--text);
-}
-
-.hero-bottom {
-    position: absolute;
-    bottom: 25px;
-    left: 6%;
-    right: 6%;
-
-    display: flex;
-    justify-content: space-between;
-
-    font-size: 9px;
-    letter-spacing: 2px;
-}
-
-
-/* =====================================
-   GENERAL SECTIONS
-===================================== */
+/* ОБЩИЕ ЗАГОЛОВКИ */
 
 .section {
     padding: 110px 8%;
 }
 
 .section-label {
-    display: block;
-    margin-bottom: 15px;
-
     color: var(--accent);
-
     font-size: 10px;
     font-weight: 600;
     letter-spacing: 4px;
     text-transform: uppercase;
+    margin-bottom: 15px;
 }
 
 .section-title {
-    margin-bottom: 25px;
-
     font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(38px, 5vw, 65px);
+    font-size: clamp(38px, 5vw, 62px);
     font-weight: 500;
-    line-height: 1.05;
+    line-height: 1.1;
+    margin-bottom: 25px;
 }
 
-.section-heading {
-    max-width: 760px;
-    margin: 0 auto;
-    text-align: center;
-}
-
-.section-heading > p {
+.section-text {
+    max-width: 750px;
     color: var(--muted);
-    font-size: 13px;
+    font-size: 14px;
     line-height: 2;
 }
 
-
-/* =====================================
-   INTRODUCTION
-===================================== */
+/* ВСТУПЛЕНИЕ */
 
 .intro {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
-    gap: 75px;
-}
-
-.intro-image-wrap,
-.fashion-image-wrap {
-    position: relative;
-    overflow: hidden;
+    gap: 70px;
 }
 
 .intro-image {
-    display: block;
     width: 100%;
-    height: 540px;
+    height: 520px;
     object-fit: cover;
-    transition: transform 0.7s ease;
 }
 
-.intro-image-wrap:hover img,
-.fashion-image-wrap:hover img {
-    transform: scale(1.035);
+.intro-content {
+    padding: 20px 0;
 }
 
-.image-caption {
-    position: absolute;
-    bottom: 20px;
-    left: 20px;
-
-    color: white;
-    font-size: 9px;
-    letter-spacing: 2px;
-    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.5);
-}
-
-.intro-content p {
-    margin-bottom: 18px;
-
-    color: var(--muted);
-    font-size: 13px;
-    line-height: 2.1;
-}
-
-.text-link {
-    display: inline-block;
-    margin-top: 15px;
-
-    color: var(--accent);
-    font-size: 10px;
-    font-weight: 600;
-    letter-spacing: 2px;
-
-    transition: color 0.3s ease;
-}
-
-.text-link:hover {
-    color: var(--text);
-}
-
-
-/* =====================================
-   TIMELINE
-===================================== */
+/* ХРОНОЛОГИЯ */
 
 .timeline-section {
     background: #eae6df;
     text-align: center;
 }
 
-.timeline {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 13px;
-
-    margin: 50px auto 35px;
-}
-
-.timeline-button {
-    min-width: 95px;
-    padding: 14px 20px;
-
-    background: transparent;
-    border: 1px solid #bdb5aa;
-
-    color: var(--text);
-    cursor: pointer;
-
-    font-size: 13px;
-    letter-spacing: 1px;
-
-    transition: all 0.3s ease;
-}
-
-.timeline-button:hover,
-.timeline-button.active {
-    background: var(--text);
-    color: white;
-    border-color: var(--text);
-}
-
-.timeline-result {
-    max-width: 680px;
-    min-height: 130px;
+.timeline-section .section-text {
     margin: 0 auto;
 }
 
-.timeline-year {
-    display: block;
-    margin-bottom: 12px;
-
-    color: var(--accent);
-
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 45px;
+.timeline {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 55px auto 35px;
 }
 
-.timeline-result p {
+.timeline button {
+    min-width: 95px;
+    padding: 15px 20px;
+    border: 1px solid #bdb5aa;
+    background: transparent;
+    color: var(--text);
+    cursor: pointer;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.timeline button:hover,
+.timeline button.active {
+    background: var(--text);
+    color: var(--white);
+    border-color: var(--text);
+}
+
+.timeline-description {
+    max-width: 650px;
+    min-height: 90px;
+    margin: 0 auto;
     color: #625e58;
-    font-size: 13px;
+    font-size: 14px;
     line-height: 2;
 }
 
-
-/* =====================================
-   FASHION HOUSE SECTIONS
-===================================== */
+/* РАЗДЕЛЫ МОДНЫХ ДОМОВ */
 
 .fashion-section {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
-    gap: 75px;
-
+    gap: 70px;
     border-bottom: 1px solid var(--line);
 }
 
-.fashion-section.reverse {
+.fashion-section:nth-child(even) {
     background: #f0ede7;
 }
 
-.fashion-section.reverse .fashion-image-wrap {
+.fashion-section.reverse .fashion-image {
     order: 2;
 }
 
 .fashion-image {
-    display: block;
     width: 100%;
     height: 560px;
     object-fit: cover;
+}
 
-    transition: transform 0.7s ease;
+.fashion-content {
+    padding: 25px 0;
 }
 
 .fashion-number {
     display: block;
-    margin-bottom: 12px;
-
     color: var(--accent);
-
     font-family: 'Cormorant Garamond', serif;
-    font-size: 21px;
+    font-size: 22px;
+    margin-bottom: 10px;
 }
 
 .fashion-content h2 {
-    margin-bottom: 10px;
-
     font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(48px, 7vw, 82px);
+    font-size: clamp(45px, 6vw, 75px);
     font-weight: 500;
     line-height: 1;
-    letter-spacing: 2px;
-}
-
-.fashion-subtitle {
-    display: block;
     margin-bottom: 25px;
-
-    color: var(--accent);
-    font-size: 10px;
-    letter-spacing: 2px;
 }
 
 .fashion-content p {
-    margin-bottom: 18px;
-
     color: var(--muted);
     font-size: 13px;
     line-height: 2.1;
+    margin-bottom: 18px;
 }
 
-.fashion-year {
-    display: inline-block;
-    margin-top: 12px;
-
+.fashion-caption {
+    display: block;
+    margin-top: 15px;
     color: var(--accent);
     font-size: 10px;
-    font-weight: 600;
     letter-spacing: 2px;
+    text-transform: uppercase;
 }
 
-
-/* =====================================
-   HISTORY CAROUSEL SECTION
-===================================== */
+/* ИСТОРИЯ СОЗДАНИЯ МОДНЫХ ДОМОВ */
 
 .origins-section {
-    padding: 120px 8%;
     background: #eae6df;
+    padding: 110px 8%;
 }
 
 .origins-heading {
-    max-width: 760px;
-    margin: 0 auto 65px;
+    max-width: 750px;
+    margin: 0 auto 55px;
     text-align: center;
 }
 
@@ -459,287 +299,189 @@ button {
     line-height: 2;
 }
 
+/* КАРТОЧКИ ИСТОРИИ */
 
-/* BRAND CAROUSEL */
-
-.brand-carousel {
-    max-width: 1050px;
-    margin: 0 auto 35px;
-
-    display: flex;
-    align-items: center;
-    gap: 18px;
+.history-card {
+    max-width: 950px;
+    margin: 0 auto 18px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-.brand-list {
-    display: flex;
-    flex: 1;
-    justify-content: space-between;
-    gap: 12px;
+.history-card:hover {
+    border-color: var(--accent);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
 }
 
-.brand-tab {
-    flex: 1;
-    min-height: 85px;
-    padding: 15px 8px;
-
-    background: transparent;
-    border: 1px solid #cfc7bc;
-
-    color: #77736e;
-    cursor: pointer;
-
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 19px;
-    font-weight: 600;
-    letter-spacing: 1px;
-
-    transition: all 0.3s ease;
-}
-
-.brand-tab span {
-    display: block;
-    margin-bottom: 8px;
-
-    color: #a28a70;
-
-    font-family: 'Montserrat', sans-serif;
-    font-size: 9px;
-    letter-spacing: 2px;
-}
-
-.brand-tab:hover {
-    background: #f7f5f0;
-    color: #252525;
-    border-color: #9c8062;
-}
-
-.brand-tab.active {
-    background: #252525;
-    color: #fff;
-    border-color: #252525;
-}
-
-.brand-tab.active span {
-    color: #c4a989;
-}
-
-
-/* CAROUSEL ARROWS */
-
-.carousel-arrow {
-    width: 43px;
-    height: 43px;
-    flex-shrink: 0;
-
-    border: 1px solid #b9afa2;
-    border-radius: 50%;
-
-    background: transparent;
-    color: #252525;
-
-    font-size: 22px;
-    cursor: pointer;
-
-    transition: all 0.3s ease;
-}
-
-.carousel-arrow:hover {
-    background: #252525;
-    color: #fff;
-    border-color: #252525;
-}
-
-
-/* BRAND STORY CARD */
-
-.brand-story {
-    position: relative;
-
-    max-width: 1050px;
-    min-height: 390px;
-
-    margin: 0 auto;
-    padding: 35px 45px 45px;
-
-    background: #f7f5f0;
-    border: 1px solid #ded9d0;
-
-    overflow: hidden;
-}
-
-.story-topline {
-    display: flex;
-    justify-content: space-between;
-
-    padding-bottom: 18px;
-    border-bottom: 1px solid #ded9d0;
-
-    color: #9c8062;
-
-    font-size: 9px;
-    font-weight: 600;
-    letter-spacing: 2px;
-}
-
-.story-main {
-    display: grid;
-    grid-template-columns: 1.5fr 0.7fr;
-    align-items: center;
-    gap: 45px;
-
-    padding-top: 40px;
-}
-
-.story-text {
-    position: relative;
-    z-index: 1;
-}
-
-.story-eyebrow {
-    color: #9c8062;
-
-    font-size: 10px;
-    font-weight: 600;
-    letter-spacing: 3px;
-}
-
-.story-text h3 {
-    margin: 12px 0 20px;
-
-    font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(45px, 7vw, 75px);
-    font-weight: 500;
-    line-height: 1;
-    letter-spacing: 2px;
-}
-
-.story-description {
-    max-width: 650px;
-
-    color: #77736e;
-    font-size: 13px;
-    line-height: 2.1;
-}
-
-.story-fact {
-    margin-top: 25px;
-    padding: 18px 22px;
-
-    background: #eeeae3;
-    border-left: 2px solid #9c8062;
-}
-
-.fact-label {
-    display: block;
-    margin-bottom: 8px;
-
-    color: #9c8062;
-
-    font-size: 9px;
-    font-weight: 600;
-    letter-spacing: 2px;
-}
-
-.story-fact p {
-    color: #625e58;
-    font-size: 12px;
-    line-height: 1.9;
-}
-
-.story-dates {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 9px;
-
-    margin-top: 22px;
-}
-
-.story-dates span {
-    padding: 8px 12px;
-
-    border: 1px solid #ded9d0;
-
-    color: #9c8062;
-
-    font-size: 10px;
-    letter-spacing: 1px;
-}
-
-
-/* DECORATIVE NUMBER */
-
-.story-decoration {
-    min-height: 260px;
-
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-
-    border-left: 1px solid #ded9d0;
-}
-
-.decoration-number {
-    color: #e8e1d7;
-
-    font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(100px, 15vw, 170px);
-    line-height: 1;
-}
-
-.decoration-caption {
-    margin-top: 10px;
-
-    color: #9c8062;
-
-    font-size: 9px;
-    letter-spacing: 3px;
-}
-
-
-/* CAROUSEL PROGRESS */
-
-.carousel-footer {
-    max-width: 1050px;
-    margin: 22px auto 0;
-
+.history-card summary {
     display: flex;
     align-items: center;
     gap: 20px;
+    padding: 25px 30px;
+    cursor: pointer;
+    list-style: none;
+}
 
-    color: #9c8062;
+.history-card summary::-webkit-details-marker {
+    display: none;
+}
 
-    font-size: 9px;
+.history-number {
+    color: var(--accent);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    min-width: 45px;
+}
+
+.history-title {
+    flex: 1;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 29px;
     font-weight: 600;
+}
+
+.history-icon {
+    color: var(--accent);
+    font-size: 25px;
+    transition: transform 0.3s ease;
+}
+
+.history-card[open] .history-icon {
+    transform: rotate(45deg);
+}
+
+.history-content {
+    padding: 0 30px 30px 95px;
+    animation: historyFade 0.4s ease;
+}
+
+.history-content p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.history-fact {
+    padding: 18px 22px;
+    margin: 20px 0;
+    background: #eeeae3;
+    border-left: 2px solid var(--accent);
+}
+
+.history-fact strong {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--text);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.history-fact p {
+    margin: 0;
+}
+
+.history-dates {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.history-dates span {
+    padding: 8px 13px;
+    border: 1px solid var(--line);
+    color: var(--accent);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* КНОПКА ПЕРЕХОДА К СЛЕДУЮЩЕЙ ИСТОРИИ */
+
+.history-navigation {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.history-next {
+    padding: 16px 30px;
+    background: var(--text);
+    color: var(--white);
+    border: 1px solid var(--text);
+    cursor: pointer;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.history-next:hover {
+    background: transparent;
+    color: var(--text);
+}
+
+/* ЗАКЛЮЧЕНИЕ */
+
+.conclusion {
+    padding: 130px 8%;
+    text-align: center;
+    background: #252525;
+    color: var(--white);
+}
+
+.conclusion .section-label {
+    color: #c4a989;
+}
+
+.conclusion h2 {
+    max-width: 800px;
+    margin: 0 auto 25px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(40px, 6vw, 75px);
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+.conclusion p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #c4c0ba;
+    font-size: 13px;
+    line-height: 2;
+}
+
+/* ПОДВАЛ */
+
+footer {
+    padding: 30px 8%;
+    background: #1c1c1c;
+    color: #aaa49c;
+    text-align: center;
+    font-size: 10px;
     letter-spacing: 1.5px;
 }
 
-.carousel-progress {
-    flex: 1;
-    height: 2px;
-    background: #d3cbc0;
+/* АНИМАЦИЯ ПОЯВЛЕНИЯ */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
 }
 
-.carousel-progress-fill {
-    width: 20%;
-    height: 100%;
-    background: #9c8062;
-
-    transition: width 0.35s ease;
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
 }
 
-
-/* STORY ANIMATION */
-
-.brand-story.changing .story-main {
-    animation: storyAppear 0.45s ease;
-}
-
-@keyframes storyAppear {
+@keyframes historyFade {
     from {
         opacity: 0;
-        transform: translateY(12px);
+        transform: translateY(10px);
     }
 
     to {
@@ -748,109 +490,23 @@ button {
     }
 }
 
+/* АДАПТАЦИЯ ДЛЯ ПЛАНШЕТОВ */
 
-/* =====================================
-   CONCLUSION
-===================================== */
-
-.conclusion {
-    padding: 130px 8%;
-
-    background: #252525;
-    color: white;
-
-    text-align: center;
-}
-
-.conclusion-content {
-    max-width: 850px;
-    margin: 0 auto;
-}
-
-.conclusion .section-label {
-    color: #c4a989;
-}
-
-.conclusion h2 {
-    margin-bottom: 25px;
-
-    font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(40px, 6vw, 76px);
-    font-weight: 400;
-    line-height: 1.1;
-}
-
-.conclusion p {
-    max-width: 650px;
-    margin: 0 auto;
-
-    color: #c4c0ba;
-    font-size: 13px;
-    line-height: 2;
-}
-
-
-/* =====================================
-   FOOTER
-===================================== */
-
-footer {
-    padding: 30px 8%;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    background: #1c1c1c;
-    color: #aaa49c;
-
-    font-size: 9px;
-    letter-spacing: 2px;
-}
-
-
-/* =====================================
-   REVEAL ANIMATION
-===================================== */
-
-.reveal {
-    opacity: 0;
-    transform: translateY(30px);
-
-    transition:
-        opacity 0.8s ease,
-        transform 0.8s ease;
-}
-
-.reveal.visible {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-
-/* =====================================
-   TABLET
-===================================== */
-
-@media (max-width: 1100px) {
-
+@media (max-width: 1000px) {
     .navbar {
-        padding: 16px 4%;
+        padding: 18px 5%;
     }
 
     .nav-links {
-        gap: 11px;
+        gap: 14px;
     }
 
     .nav-links a {
-        font-size: 8px;
+        font-size: 9px;
     }
 
-    .logo {
-        font-size: 21px;
-    }
-
-    .section {
+    .section,
+    .origins-section {
         padding: 85px 6%;
     }
 
@@ -863,29 +519,22 @@ footer {
     .fashion-image {
         height: 450px;
     }
-
 }
 
-
-/* =====================================
-   MOBILE / TABLET
-===================================== */
+/* АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНОВ */
 
 @media (max-width: 800px) {
-
     .navbar {
         position: absolute;
-
         flex-direction: column;
-        gap: 13px;
-
+        gap: 15px;
         padding: 15px 4%;
     }
 
     .nav-links {
         justify-content: center;
         flex-wrap: wrap;
-        gap: 9px 14px;
+        gap: 10px 16px;
     }
 
     .nav-links a {
@@ -894,11 +543,7 @@ footer {
 
     .hero {
         min-height: 85vh;
-        padding-top: 155px;
-    }
-
-    .hero h1 {
-        font-size: clamp(55px, 12vw, 85px);
+        padding-top: 150px;
     }
 
     .intro,
@@ -907,7 +552,7 @@ footer {
         gap: 30px;
     }
 
-    .fashion-section.reverse .fashion-image-wrap {
+    .fashion-section.reverse .fashion-image {
         order: 0;
     }
 
@@ -916,81 +561,57 @@ footer {
         height: 400px;
     }
 
-    .section {
+    .fashion-content {
+        padding: 10px 0;
+    }
+
+    .section,
+    .origins-section {
         padding: 75px 6%;
     }
 
     .timeline {
-        gap: 9px;
+        gap: 10px;
     }
 
-    .timeline-button {
+    .timeline button {
         min-width: 75px;
         padding: 12px 14px;
+        font-size: 12px;
     }
 
-    .origins-section {
-        padding: 85px 5%;
+    .history-card summary {
+        gap: 12px;
+        padding: 20px;
     }
 
-    .brand-carousel {
-        gap: 9px;
+    .history-number {
+        min-width: 35px;
+        font-size: 21px;
     }
 
-    .brand-list {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 8px;
+    .history-title {
+        font-size: 24px;
     }
 
-    .brand-tab {
-        min-height: 65px;
-        font-size: 16px;
-    }
-
-    .brand-tab:last-child {
-        grid-column: 1 / -1;
-    }
-
-    .carousel-arrow {
-        width: 35px;
-        height: 35px;
-        font-size: 18px;
-    }
-
-    .brand-story {
-        padding: 25px;
-    }
-
-    .story-main {
-        grid-template-columns: 1fr;
-        gap: 20px;
-        padding-top: 30px;
-    }
-
-    .story-decoration {
-        display: none;
+    .history-content {
+        padding: 0 20px 25px;
     }
 
     .conclusion {
         padding: 90px 6%;
     }
-
 }
 
-
-/* =====================================
-   SMALL MOBILE
-===================================== */
+/* МАЛЕНЬКИЕ ЭКРАНЫ */
 
 @media (max-width: 480px) {
-
     .logo {
-        font-size: 21px;
+        font-size: 23px;
     }
 
     .nav-links {
-        gap: 8px 11px;
+        gap: 9px 12px;
     }
 
     .nav-links a {
@@ -998,12 +619,8 @@ footer {
         letter-spacing: 0.7px;
     }
 
-    .hero {
-        min-height: 80vh;
-    }
-
     .hero h1 {
-        font-size: 54px;
+        font-size: 52px;
     }
 
     .hero-subtitle {
@@ -1011,12 +628,12 @@ footer {
         letter-spacing: 3px;
     }
 
-    .hero-bottom {
-        font-size: 7px;
-        letter-spacing: 1px;
+    .hero p {
+        font-size: 11px;
     }
 
-    .section {
+    .section,
+    .origins-section {
         padding: 65px 20px;
     }
 
@@ -1026,88 +643,55 @@ footer {
     }
 
     .fashion-content h2 {
-        font-size: 52px;
+        font-size: 48px;
     }
 
-    .timeline-button {
+    .timeline button {
         min-width: 65px;
         padding: 10px;
         font-size: 11px;
     }
 
-    .origins-section {
-        padding: 65px 18px;
+    .history-card summary {
+        padding: 17px 15px;
+        gap: 10px;
     }
 
-    .brand-carousel {
-        gap: 6px;
+    .history-title {
+        font-size: 21px;
     }
 
-    .brand-tab {
-        font-size: 14px;
-        padding: 12px 5px;
+    .history-number {
+        min-width: 28px;
+        font-size: 18px;
     }
 
-    .brand-tab span {
-        font-size: 8px;
+    .history-content {
+        padding: 0 15px 20px;
     }
 
-    .carousel-arrow {
-        width: 30px;
-        height: 30px;
-        font-size: 16px;
-    }
-
-    .brand-story {
-        padding: 20px 17px;
-    }
-
-    .story-topline {
-        font-size: 8px;
-    }
-
-    .story-text h3 {
-        font-size: 48px;
-    }
-
-    .story-description {
-        font-size: 12px;
-    }
-
-    .story-fact {
+    .history-fact {
         padding: 15px;
     }
 
-    .story-dates span {
+    .history-dates span {
         font-size: 9px;
     }
 
-    .carousel-footer {
-        gap: 10px;
-        font-size: 7px;
-    }
-
-    .conclusion {
-        padding: 75px 20px;
+    .history-next {
+        padding: 14px 20px;
+        font-size: 9px;
     }
 
     footer {
-        flex-direction: column;
-        gap: 10px;
         padding: 25px 15px;
-        text-align: center;
-        font-size: 8px;
+        font-size: 9px;
     }
-
 }
 
-
-/* =====================================
-   REDUCED MOTION
-===================================== */
+/* УЧЁТ НАСТРОЙКИ УМЕНЬШЕНИЯ АНИМАЦИИ */
 
 @media (prefers-reduced-motion: reduce) {
-
     html {
         scroll-behavior: auto;
     }
@@ -1123,214 +707,4 @@ footer {
         opacity: 1;
         transform: none;
     }
-
-}
-
-/* =====================================
-   BURGUNDY EDITION
-   FASHION ARCHIVE
-===================================== */
-
-/* НАВИГАЦИЯ */
-
-.navbar {
-    border-bottom: 2px solid var(--burgundy);
-}
-
-.logo {
-    color: var(--burgundy);
-}
-
-.nav-links a:hover {
-    color: var(--burgundy);
-}
-
-
-/* ГЛАВНАЯ ОБЛОЖКА */
-
-.hero-button {
-    border-color: #eadde0;
-}
-
-.hero-button:hover {
-    background: var(--burgundy);
-    color: white;
-    border-color: var(--burgundy);
-}
-
-.hero-subtitle {
-    color: #eadde0;
-}
-
-
-/* ОБЩИЕ ЗАГОЛОВКИ */
-
-.section-label {
-    color: var(--burgundy);
-}
-
-.text-link {
-    color: var(--burgundy);
-}
-
-.text-link:hover {
-    color: var(--burgundy-light);
-}
-
-
-/* ХРОНОЛОГИЯ */
-
-.timeline-button:hover,
-.timeline-button.active {
-    background: var(--burgundy);
-    border-color: var(--burgundy);
-}
-
-.timeline-year {
-    color: var(--burgundy);
-}
-
-
-/* МОДНЫЕ ДОМА */
-
-.fashion-number {
-    color: var(--burgundy);
-}
-
-.fashion-subtitle {
-    color: var(--burgundy);
-}
-
-.fashion-year {
-    color: var(--burgundy);
-}
-
-.image-caption {
-    background: rgba(112, 45, 61, 0.75);
-    padding: 7px 10px;
-}
-
-
-/* ЗАКЛЮЧЕНИЕ */
-
-.conclusion {
-    background: var(--burgundy);
-}
-
-.conclusion .section-label {
-    color: #e7cbd2;
-}
-
-
-/* =====================================
-   КАРУСЕЛЬ ИСТОРИИ
-===================================== */
-
-.brand-tab {
-    border-color: #cbb8bc;
-}
-
-.brand-tab span {
-    color: var(--burgundy-light);
-}
-
-.brand-tab:hover {
-    border-color: var(--burgundy);
-    color: var(--burgundy);
-}
-
-.brand-tab.active {
-    background: var(--burgundy);
-    border-color: var(--burgundy);
-    color: white;
-}
-
-.brand-tab.active span {
-    color: #eadde0;
-}
-
-
-/* СТРЕЛКИ */
-
-.carousel-arrow {
-    border-color: var(--burgundy-light);
-    color: var(--burgundy);
-}
-
-.carousel-arrow:hover {
-    background: var(--burgundy);
-    border-color: var(--burgundy);
-    color: white;
-}
-
-
-/* ИСТОРИЯ БРЕНДА */
-
-.story-topline {
-    color: var(--burgundy);
-    border-bottom-color: var(--burgundy-pale);
-}
-
-.story-eyebrow {
-    color: var(--burgundy);
-}
-
-.story-text h3 {
-    color: var(--burgundy);
-}
-
-.story-fact {
-    background: var(--burgundy-pale);
-    border-left-color: var(--burgundy);
-}
-
-.fact-label {
-    color: var(--burgundy);
-}
-
-.story-dates span {
-    color: var(--burgundy);
-    border-color: #d7bec4;
-}
-
-.decoration-number {
-    color: #eadde0;
-}
-
-.decoration-caption {
-    color: var(--burgundy);
-}
-
-
-/* ПОЛОСА ПРОГРЕССА */
-
-.carousel-footer {
-    color: var(--burgundy);
-}
-
-.carousel-progress {
-    background: #d9c6cb;
-}
-
-.carousel-progress-fill {
-    background: var(--burgundy);
-}
-
-
-/* ПОДВАЛ */
-
-footer {
-    background: #49202b;
-    color: #eadde0;
-}
-
-
-/* ПЛАВНЫЕ АКЦЕНТЫ */
-
-.brand-story {
-    border-top: 3px solid var(--burgundy);
-}
-
-.history-card:hover {
-    border-color: var(--burgundy);
 }
