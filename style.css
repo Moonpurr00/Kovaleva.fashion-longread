@@ -8,20 +8,50 @@ body {
   background: #f3eee7;
   color: #24211f;
   font-family: Georgia, serif;
-  line-height: 1.7;
+  line-height: 1.8;
 }
 
-body > h1 {
+header {
   background: #29211f;
   color: #f3eee7;
-  padding: 100px 30px 25px;
-  font-size: clamp(42px, 8vw, 90px);
   text-align: center;
-  letter-spacing: 5px;
+  padding: 100px 20px;
 }
 
-body > p {
+header h1 {
+  font-size: clamp(45px, 9vw, 100px);
+  line-height: 1.1;
+  margin: 30px 0;
+}
+
+header p {
+  letter-spacing: 3px;
+}
+
+main {
+  max-width: 850px;
+  margin: auto;
+  padding: 50px 25px;
+}
+
+section {
+  padding: 55px 0;
+  border-bottom: 1px solid #b9aaa0;
+}
+
+section h2 {
+  font-size: 35px;
+  margin-bottom: 20px;
+  color: #762f39;
+}
+
+section p {
+  font-size: 19px;
+}
+
+footer {
+  background: #29211f;
+  color: #f3eee7;
   text-align: center;
-  padding: 30px;
-  font-size: 20px;
+  padding: 35px;
 }
