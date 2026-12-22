@@ -7,7 +7,13 @@
     --bg: #f7f5f0;
     --text: #252525;
     --muted: #77736e;
+
+    /* ОСНОВНЫЕ АКЦЕНТЫ */
     --accent: #9c8062;
+    --burgundy: #702d3d;
+    --burgundy-light: #a65b6b;
+    --burgundy-pale: #eadde0;
+
     --line: #ded9d0;
     --white: #ffffff;
 }
@@ -1118,4 +1124,213 @@ footer {
         transform: none;
     }
 
+}
+
+/* =====================================
+   BURGUNDY EDITION
+   FASHION ARCHIVE
+===================================== */
+
+/* НАВИГАЦИЯ */
+
+.navbar {
+    border-bottom: 2px solid var(--burgundy);
+}
+
+.logo {
+    color: var(--burgundy);
+}
+
+.nav-links a:hover {
+    color: var(--burgundy);
+}
+
+
+/* ГЛАВНАЯ ОБЛОЖКА */
+
+.hero-button {
+    border-color: #eadde0;
+}
+
+.hero-button:hover {
+    background: var(--burgundy);
+    color: white;
+    border-color: var(--burgundy);
+}
+
+.hero-subtitle {
+    color: #eadde0;
+}
+
+
+/* ОБЩИЕ ЗАГОЛОВКИ */
+
+.section-label {
+    color: var(--burgundy);
+}
+
+.text-link {
+    color: var(--burgundy);
+}
+
+.text-link:hover {
+    color: var(--burgundy-light);
+}
+
+
+/* ХРОНОЛОГИЯ */
+
+.timeline-button:hover,
+.timeline-button.active {
+    background: var(--burgundy);
+    border-color: var(--burgundy);
+}
+
+.timeline-year {
+    color: var(--burgundy);
+}
+
+
+/* МОДНЫЕ ДОМА */
+
+.fashion-number {
+    color: var(--burgundy);
+}
+
+.fashion-subtitle {
+    color: var(--burgundy);
+}
+
+.fashion-year {
+    color: var(--burgundy);
+}
+
+.image-caption {
+    background: rgba(112, 45, 61, 0.75);
+    padding: 7px 10px;
+}
+
+
+/* ЗАКЛЮЧЕНИЕ */
+
+.conclusion {
+    background: var(--burgundy);
+}
+
+.conclusion .section-label {
+    color: #e7cbd2;
+}
+
+
+/* =====================================
+   КАРУСЕЛЬ ИСТОРИИ
+===================================== */
+
+.brand-tab {
+    border-color: #cbb8bc;
+}
+
+.brand-tab span {
+    color: var(--burgundy-light);
+}
+
+.brand-tab:hover {
+    border-color: var(--burgundy);
+    color: var(--burgundy);
+}
+
+.brand-tab.active {
+    background: var(--burgundy);
+    border-color: var(--burgundy);
+    color: white;
+}
+
+.brand-tab.active span {
+    color: #eadde0;
+}
+
+
+/* СТРЕЛКИ */
+
+.carousel-arrow {
+    border-color: var(--burgundy-light);
+    color: var(--burgundy);
+}
+
+.carousel-arrow:hover {
+    background: var(--burgundy);
+    border-color: var(--burgundy);
+    color: white;
+}
+
+
+/* ИСТОРИЯ БРЕНДА */
+
+.story-topline {
+    color: var(--burgundy);
+    border-bottom-color: var(--burgundy-pale);
+}
+
+.story-eyebrow {
+    color: var(--burgundy);
+}
+
+.story-text h3 {
+    color: var(--burgundy);
+}
+
+.story-fact {
+    background: var(--burgundy-pale);
+    border-left-color: var(--burgundy);
+}
+
+.fact-label {
+    color: var(--burgundy);
+}
+
+.story-dates span {
+    color: var(--burgundy);
+    border-color: #d7bec4;
+}
+
+.decoration-number {
+    color: #eadde0;
+}
+
+.decoration-caption {
+    color: var(--burgundy);
+}
+
+
+/* ПОЛОСА ПРОГРЕССА */
+
+.carousel-footer {
+    color: var(--burgundy);
+}
+
+.carousel-progress {
+    background: #d9c6cb;
+}
+
+.carousel-progress-fill {
+    background: var(--burgundy);
+}
+
+
+/* ПОДВАЛ */
+
+footer {
+    background: #49202b;
+    color: #eadde0;
+}
+
+
+/* ПЛАВНЫЕ АКЦЕНТЫ */
+
+.brand-story {
+    border-top: 3px solid var(--burgundy);
+}
+
+.history-card:hover {
+    border-color: var(--burgundy);
 }
