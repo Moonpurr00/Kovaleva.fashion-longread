@@ -7,6 +7,38 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
+<script>
+function showYear(year) {
+  const events = {
+    1854: {
+      title: "1854 — Louis Vuitton",
+      text: "В Париже появляется дом Louis Vuitton, начавший свою историю с дорожных сундуков."
+    },
+    1910: {
+      title: "1910 — Chanel",
+      text: "Габриэль Шанель открывает свой первый магазин шляп в Париже."
+    },
+    1913: {
+      title: "1913 — Prada",
+      text: "Марио Прада открывает магазин кожаных изделий в Милане."
+    },
+    1921: {
+      title: "1921 — Gucci",
+      text: "Гуччио Гуччи основывает свой модный дом во Флоренции."
+    },
+    1946: {
+      title: "1946 — Dior",
+      text: "Кристиан Диор основывает собственный модный дом в Париже."
+    }
+  };
+
+  document.getElementById("year-title").textContent =
+    events[year].title;
+
+  document.getElementById("year-text").textContent =
+    events[year].text;
+}
+</script>
 <body>
 
   <nav class="menu">
@@ -37,6 +69,27 @@
       </p>
     </section>
 
+<section class="timeline" id="timeline">
+  <p class="number">ИСТОРИЯ МОДЫ</p>
+  <h2>Путешествие<br>во времени</h2>
+  <p>Пять дат, которые изменили историю моды.</p>
+
+  <div class="timeline-buttons">
+    <button onclick="showYear(1854)">1854</button>
+    <button onclick="showYear(1910)">1910</button>
+    <button onclick="showYear(1913)">1913</button>
+    <button onclick="showYear(1921)">1921</button>
+    <button onclick="showYear(1946)">1946</button>
+  </div>
+
+  <div class="timeline-card">
+    <h3 id="year-title">1854 — Louis Vuitton</h3>
+    <p id="year-text">
+      В Париже появляется дом Louis Vuitton,
+      начавший свою историю с дорожных сундуков.
+    </p>
+  </div>
+</section>
     <section id="chanel">
       <p class="number">01 — PARIS</p>
       <h2>CHANEL</h2>
