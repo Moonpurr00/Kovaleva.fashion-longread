@@ -1,343 +1,329 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+    <title>История великих модных домов</title>
 
-html {
-    scroll-behavior: smooth;
-}
+    <link rel="stylesheet" href="style.css">
+</head>
 
-body {
-    background: #f7f3ed;
-    color: #292321;
-    font-family: 'Montserrat', sans-serif;
-    line-height: 1.8;
-}
+<body>
 
-/* МЕНЮ */
+    <!-- МЕНЮ -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">FASHION ARCHIVE</a>
 
-header {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: #f7f3ed;
-    border-bottom: 1px solid #e5ddd2;
-}
+            <ul class="nav-links">
+                <li><a href="#timeline">История</a></li>
+                <li><a href="#chanel">Chanel</a></li>
+                <li><a href="#dior">Dior</a></li>
+                <li><a href="#gucci">Gucci</a></li>
+                <li><a href="#prada">Prada</a></li>
+                <li><a href="#louis-vuitton">Louis Vuitton</a></li>
+            </ul>
+        </nav>
+    </header>
 
-.navbar {
-    min-height: 75px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 15px 6%;
-    gap: 20px;
-}
+    <!-- ОБЛОЖКА -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="hero-subtitle">THE WORLD OF FASHION</p>
 
-.logo {
-    color: #5a3035;
-    text-decoration: none;
-    font-size: 15px;
-    font-weight: 600;
-    letter-spacing: 3px;
-}
+            <h1>
+                История великих<br>
+                модных домов
+            </h1>
 
-.nav-links {
-    display: flex;
-    list-style: none;
-    gap: 22px;
-    flex-wrap: wrap;
-}
+            <p class="hero-description">
+                Искусство, стиль и наследие,
+                изменившие историю моды.
+            </p>
 
-.nav-links a {
-    text-decoration: none;
-    color: #403632;
-    font-size: 11px;
-    letter-spacing: 1px;
-    transition: color 0.3s;
-}
+            <a href="#timeline" class="hero-button">
+                ИССЛЕДОВАТЬ
+            </a>
+        </div>
+    </section>
 
-.nav-links a:hover {
-    color: #a36c70;
-}
+    <!-- ВСТУПЛЕНИЕ -->
+    <section class="intro">
+        <p class="section-label">FASHION HISTORY</p>
 
-/* ОБЛОЖКА */
+        <h2>Мода — это больше, чем одежда</h2>
 
-.hero {
-    min-height: 85vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 80px 20px;
-    color: #fff;
+        <p>
+            За каждым великим модным домом стоит своя история:
+            смелые идеи, талантливые дизайнеры и стремление
+            изменить представление о красоте.
+        </p>
 
-    background:
-        linear-gradient(
-            rgba(25, 18, 18, 0.45),
-            rgba(25, 18, 18, 0.55)
-        ),
-        url("https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1800&q=85")
-        center/cover no-repeat;
-}
+        <p>
+            Мы отправимся в путешествие по истории пяти
+            легендарных домов моды, которые оставили
+            заметный след в мировой культуре.
+        </p>
+    </section>
 
-.hero-content {
-    max-width: 850px;
-}
+    <!-- ХРОНОЛОГИЯ -->
+    <section class="timeline" id="timeline">
+        <p class="section-label">TIMELINE</p>
 
-.hero-subtitle {
-    letter-spacing: 5px;
-    font-size: 13px;
-    margin-bottom: 25px;
-}
+        <h2>История в датах</h2>
 
-.hero h1 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(48px, 8vw, 90px);
-    line-height: 1.05;
-    margin-bottom: 25px;
-    font-weight: 500;
-}
+        <div class="timeline-buttons">
+            <button onclick="showYear(1854)">1854</button>
+            <button onclick="showYear(1910)">1910</button>
+            <button onclick="showYear(1913)">1913</button>
+            <button onclick="showYear(1921)">1921</button>
+            <button onclick="showYear(1946)">1946</button>
+        </div>
 
-.hero-description {
-    font-size: 16px;
-    margin-bottom: 35px;
-}
+        <div class="timeline-info">
+            <h3 id="year-title">1854</h3>
 
-.hero-button {
-    display: inline-block;
-    color: white;
-    border: 1px solid white;
-    padding: 15px 32px;
-    text-decoration: none;
-    letter-spacing: 2px;
-    transition: 0.3s;
-}
+            <p id="year-text">
+                Луи Вюиттон открывает собственное
+                производство чемоданов в Париже.
+            </p>
+        </div>
+    </section>
 
-.hero-button:hover {
-    background: white;
-    color: #352323;
-}
+    <!-- CHANEL -->
+    <section class="fashion-section" id="chanel">
+        <div class="fashion-image">
+            <img
+                src="https://images.unsplash.com/photo-1548624149-f9b185e9c2a7?auto=format&fit=crop&w=1200&q=85"
+                alt="Элегантный образ в стиле Chanel"
+            >
+        </div>
 
-/* ОБЩИЕ ЗАГОЛОВКИ */
+        <div class="fashion-text">
+            <p class="section-label">1910 · PARIS</p>
 
-.section-label {
-    color: #9c7370;
-    font-size: 11px;
-    letter-spacing: 4px;
-    margin-bottom: 15px;
-    font-weight: 500;
-}
+            <h2>CHANEL</h2>
 
-h2 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(36px, 5vw, 58px);
-    font-weight: 500;
-    line-height: 1.15;
-}
+            <h3>Свобода и элегантность</h3>
 
-/* ВСТУПЛЕНИЕ */
+            <p>
+                История Chanel началась в Париже благодаря
+                Габриэль Шанель. Она изменила представление
+                о женской одежде, сделав акцент на комфорте,
+                простоте и элегантности.
+            </p>
 
-.intro {
-    max-width: 850px;
-    margin: 0 auto;
-    padding: 110px 25px;
-    text-align: center;
-}
+            <p>
+                Маленькое чёрное платье, твидовые костюмы
+                и знаменитый аромат Chanel № 5 стали
+                символами модного дома.
+            </p>
+        </div>
+    </section>
 
-.intro h2 {
-    margin-bottom: 25px;
-}
+    <!-- DIOR -->
+    <section class="fashion-section reverse" id="dior">
+        <div class="fashion-image">
+            <img
+                src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=1200&q=85"
+                alt="Романтичное платье"
+            >
+        </div>
 
-.intro p:not(.section-label) {
-    color: #6d625d;
-    margin-bottom: 15px;
-}
+        <div class="fashion-text">
+            <p class="section-label">1946 · PARIS</p>
 
-/* ХРОНОЛОГИЯ */
+            <h2>DIOR</h2>
 
-.timeline {
-    background: #eae1d7;
-    padding: 100px 20px;
-    text-align: center;
-}
+            <h3>Возвращение роскоши</h3>
 
-.timeline h2 {
-    margin-bottom: 40px;
-}
+            <p>
+                Кристиан Диор основал свой модный дом
+                в 1946 году. Уже в 1947 году он представил
+                коллекцию New Look, которая произвела
+                настоящий переворот в моде.
+            </p>
 
-.timeline-buttons {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 15px;
-    margin-bottom: 45px;
-}
+            <p>
+                Dior прославился женственными силуэтами,
+                изысканными тканями и вниманием к деталям.
+            </p>
+        </div>
+    </section>
 
-.timeline-buttons button {
-    background: transparent;
-    border: 1px solid #8e6d69;
-    color: #59413e;
-    padding: 13px 25px;
-    font-family: 'Montserrat', sans-serif;
-    cursor: pointer;
-    transition: 0.3s;
-}
+    <!-- GUCCI -->
+    <section class="fashion-section" id="gucci">
+        <div class="fashion-image">
+            <img
+                src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=1200&q=85"
+                alt="Модная сумка"
+            >
+        </div>
 
-.timeline-buttons button:hover {
-    background: #68484a;
-    color: white;
-}
+        <div class="fashion-text">
+            <p class="section-label">1921 · FLORENCE</p>
 
-.timeline-info {
-    max-width: 650px;
-    margin: 0 auto;
-}
+            <h2>GUCCI</h2>
 
-.timeline-info h3 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 55px;
-    color: #704b4d;
-    margin-bottom: 10px;
-}
+            <h3>Итальянское наследие</h3>
 
-.timeline-info p {
-    color: #625651;
-}
+            <p>
+                Гуччио Гуччи основал Gucci во Флоренции
+                в 1921 году. Сначала бренд специализировался
+                на изделиях из кожи и аксессуарах.
+            </p>
 
-/* СЕКЦИИ МОДНЫХ ДОМОВ */
+            <p>
+                Со временем Gucci стал одним из самых
+                узнаваемых модных домов мира,
+                объединив традиции и смелый дизайн.
+            </p>
+        </div>
+    </section>
 
-.fashion-section {
-    display: flex;
-    align-items: center;
-    gap: 7%;
-    padding: 100px 9%;
-}
+    <!-- PRADA -->
+    <section class="fashion-section reverse" id="prada">
+        <div class="fashion-image">
+            <img
+                src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=1200&q=85"
+                alt="Дизайнерский аксессуар"
+            >
+        </div>
 
-.fashion-section.reverse {
-    flex-direction: row-reverse;
-    background: #eee7df;
-}
+        <div class="fashion-text">
+            <p class="section-label">1913 · MILAN</p>
 
-.fashion-image {
-    width: 50%;
-}
+            <h2>PRADA</h2>
 
-.fashion-image img {
-    display: block;
-    width: 100%;
-    height: 560px;
-    object-fit: cover;
-}
+            <h3>Интеллектуальный минимализм</h3>
 
-.fashion-text {
-    width: 50%;
-    max-width: 520px;
-}
+            <p>
+                История Prada началась в Милане в 1913 году.
+                Марио Прада открыл магазин кожаных изделий
+                и дорожных аксессуаров.
+            </p>
 
-.fashion-text h2 {
-    font-size: clamp(40px, 5vw, 65px);
-    color: #57383a;
-    letter-spacing: 3px;
-    margin-bottom: 5px;
-}
+            <p>
+                Позже бренд приобрёл известность благодаря
+                необычному взгляду на моду, минимализму
+                и экспериментам с материалами.
+            </p>
+        </div>
+    </section>
 
-.fashion-text h3 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 27px;
-    font-weight: 500;
-    margin-bottom: 20px;
-}
+    <!-- LOUIS VUITTON -->
+    <section class="fashion-section" id="louis-vuitton">
+        <div class="fashion-image">
+            <img
+                src="https://images.unsplash.com/photo-1565026057447-bc90a3dceb87?auto=format&fit=crop&w=1200&q=85"
+                alt="Дорожный чемодан и аксессуары"
+            >
+        </div>
 
-.fashion-text p:not(.section-label) {
-    color: #6d625d;
-    margin-bottom: 15px;
-}
+        <div class="fashion-text">
+            <p class="section-label">1854 · PARIS</p>
 
-/* ЗАКЛЮЧЕНИЕ */
+            <h2>LOUIS VUITTON</h2>
 
-.conclusion {
-    text-align: center;
-    max-width: 850px;
-    margin: 0 auto;
-    padding: 110px 25px;
-}
+            <h3>Искусство путешествий</h3>
 
-.conclusion h2 {
-    margin-bottom: 25px;
-}
+            <p>
+                Луи Вюиттон основал свой бренд в Париже
+                в 1854 году. Изначально компания занималась
+                созданием дорожных сундуков и чемоданов.
+            </p>
 
-.conclusion p:not(.section-label) {
-    color: #6d625d;
-    margin-bottom: 15px;
-}
+            <p>
+                Сегодня Louis Vuitton известен во всём мире
+                благодаря изделиям из кожи, аксессуарам
+                и узнаваемому дизайну.
+            </p>
+        </div>
+    </section>
 
-/* ПОДВАЛ */
+    <!-- ЗАКЛЮЧЕНИЕ -->
+    <section class="conclusion">
+        <p class="section-label">THE LEGACY OF FASHION</p>
 
-footer {
-    background: #382a29;
-    color: #eee5dc;
-    text-align: center;
-    padding: 40px 20px;
-}
+        <h2>Наследие, которое продолжается</h2>
 
-footer p:first-child {
-    font-size: 15px;
-    letter-spacing: 4px;
-    margin-bottom: 10px;
-}
+        <p>
+            Модные дома — это не просто известные имена.
+            Это история творчества, смелости и постоянного
+            поиска нового.
+        </p>
 
-footer p {
-    font-size: 12px;
-    color: #c9b9ae;
-}
+        <p>
+            Их идеи продолжают вдохновлять дизайнеров
+            и формировать мир современной моды.
+        </p>
+    </section>
 
-/* АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНОВ */
+    <!-- ПОДВАЛ -->
+    <footer>
+        <p>FASHION ARCHIVE</p>
+        <p>История великих модных домов</p>
+        <p>© 2026</p>
+    </footer>
 
-@media (max-width: 800px) {
-    .navbar {
-        flex-direction: column;
-    }
+    <!-- JAVASCRIPT -->
+    <script>
 
-    .nav-links {
-        justify-content: center;
-        gap: 12px 18px;
-    }
+        // ИНТЕРАКТИВНАЯ ХРОНОЛОГИЯ
 
-    .fashion-section,
-    .fashion-section.reverse {
-        flex-direction: column;
-        padding: 65px 7%;
-    }
+        function showYear(year) {
+            const title = document.getElementById("year-title");
+            const text = document.getElementById("year-text");
 
-    .fashion-image,
-    .fashion-text {
-        width: 100%;
-        max-width: none;
-    }
+            const events = {
+                1854: "Луи Вюиттон открывает собственное производство чемоданов в Париже.",
+                1910: "Габриэль Шанель открывает свой первый магазин шляпок в Париже.",
+                1913: "Марио Прада открывает магазин кожаных изделий в Милане.",
+                1921: "Гуччио Гуччи основывает модный дом Gucci во Флоренции.",
+                1946: "Кристиан Диор основывает собственный модный дом в Париже."
+            };
 
-    .fashion-image img {
-        height: 420px;
-    }
+            title.textContent = year;
+            text.textContent = events[year];
+        }
 
-    .hero {
-        min-height: 75vh;
-    }
-}
+        // АНИМАЦИЯ ПРИ ПРОКРУТКЕ
 
-@media (max-width: 480px) {
-    .fashion-image img {
-        height: 320px;
-    }
+        const animatedElements = document.querySelectorAll(
+            '.intro, .timeline, .fashion-section, .conclusion'
+        );
 
-    .timeline-buttons button {
-        padding: 10px 17px;
-    }
+        const prefersReducedMotion = window.matchMedia(
+            '(prefers-reduced-motion: reduce)'
+        ).matches;
 
-    .hero-subtitle {
-        font-size: 10px;
-        letter-spacing: 3px;
-    }
-}
+        if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+            animatedElements.forEach(element => {
+                element.classList.add('visible');
+            });
+        } else {
+            animatedElements.forEach(element => {
+                element.classList.add('reveal');
+            });
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.15
+            });
+
+            animatedElements.forEach(element => {
+                observer.observe(element);
+            });
+        }
+
+    </script>
+
+</body>
+</html>
