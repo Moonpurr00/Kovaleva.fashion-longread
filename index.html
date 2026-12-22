@@ -858,5 +858,86 @@ if ("IntersectionObserver" in window) {
 
 </script>
 
+<script>
+const fashionPeriods = [
+    {
+        date: "1850–1900",
+        title: "Рождение высокой моды",
+        text: "В Париже формируется индустрия высокой моды. Чарльз Фредерик Уорт создаёт модели для индивидуальных клиентов и меняет представление о работе дизайнера. В 1854 году Луи Вюиттон открывает собственный дом моды."
+    },
+    {
+        date: "1900–1920",
+        title: "Новая женственность",
+        text: "Мода постепенно отказывается от сложных силуэтов прошлого. В 1910 году Коко Шанель открывает магазин шляпок в Париже, а в 1913 году появляется компания Prada."
+    },
+    {
+        date: "1920–1940",
+        title: "Революция стиля",
+        text: "Короткие стрижки, свободные платья и геометрические формы становятся символами эпохи. В 1921 году Гуччио Гуччи основывает свой бренд во Флоренции."
+    },
+    {
+        date: "1940–1960",
+        title: "Золотой век Dior",
+        text: "После Второй мировой войны высокая мода переживает обновление. В 1946 году Кристиан Диор основывает свой дом, а коллекция New Look 1947 года становится знаковой."
+    },
+    {
+        date: "1960–1980",
+        title: "Мода перемен",
+        text: "Молодёжная культура, музыка и искусство влияют на одежду. Мини-юбки, яркие цвета и новые материалы отражают стремление к свободе и индивидуальности."
+    },
+    {
+        date: "1980–2000",
+        title: "Эпоха экспериментов",
+        text: "В моду входят выразительные силуэты, минимализм и смелые эксперименты. Дизайнеры переосмысляют традиции и создают новые направления."
+    },
+    {
+        date: "2000–2020",
+        title: "Новая роскошь",
+        text: "Мода становится глобальной. Цифровые технологии, социальные сети и уличный стиль меняют взаимодействие брендов с аудиторией."
+    },
+    {
+        date: "2020–2026",
+        title: "Мода будущего",
+        text: "Индустрия всё больше обсуждает экологичность, повторное использование материалов, цифровые технологии и разнообразие в моде."
+    }
+];
+
+const fashionSlider = document.getElementById("fashionSlider");
+
+function updateFashionTimeline() {
+    if (!fashionSlider) return;
+
+    const index = Number(fashionSlider.value);
+    const period = fashionPeriods[index];
+
+    const progress =
+        (index / (fashionPeriods.length - 1)) * 100;
+
+    fashionSlider.style.setProperty(
+        "--progress",
+        `${progress}%`
+    );
+
+    const date = document.getElementById("timelineDate");
+    const title = document.getElementById("timelineTitle");
+    const text = document.getElementById("timelineText");
+    const description = document.getElementById("timelineDescription");
+
+    date.textContent = period.date;
+    title.textContent = period.title;
+    text.textContent = period.text;
+
+    description.classList.remove("timeline-change");
+
+    void description.offsetWidth;
+
+    description.classList.add("timeline-change");
+}
+
+if (fashionSlider) {
+    fashionSlider.addEventListener("input", updateFashionTimeline);
+    updateFashionTimeline();
+}
+</script>
 </body>
 </html>
