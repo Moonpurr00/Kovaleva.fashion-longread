@@ -4,44 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Мир модных домов</title>
+  <meta name="description" content="История, стиль и наследие великих модных домов.">
   <link rel="stylesheet" href="style.css">
 </head>
 
-<script>
-function showYear(year) {
-  const events = {
-    1854: {
-      title: "1854 — Louis Vuitton",
-      text: "В Париже появляется дом Louis Vuitton, начавший свою историю с дорожных сундуков."
-    },
-    1910: {
-      title: "1910 — Chanel",
-      text: "Габриэль Шанель открывает свой первый магазин шляп в Париже."
-    },
-    1913: {
-      title: "1913 — Prada",
-      text: "Марио Прада открывает магазин кожаных изделий в Милане."
-    },
-    1921: {
-      title: "1921 — Gucci",
-      text: "Гуччио Гуччи основывает свой модный дом во Флоренции."
-    },
-    1946: {
-      title: "1946 — Dior",
-      text: "Кристиан Диор основывает собственный модный дом в Париже."
-    }
-  };
-
-  document.getElementById("year-title").textContent =
-    events[year].title;
-
-  document.getElementById("year-text").textContent =
-    events[year].text;
-}
-</script>
 <body>
 
+  <!-- НАВИГАЦИЯ -->
+
   <nav class="menu">
+    <a href="#timeline">ИСТОРИЯ</a>
     <a href="#chanel">CHANEL</a>
     <a href="#dior">DIOR</a>
     <a href="#gucci">GUCCI</a>
@@ -49,19 +21,29 @@ function showYear(year) {
     <a href="#louis-vuitton">LOUIS VUITTON</a>
   </nav>
 
+  <!-- ОБЛОЖКА -->
+
   <header>
     <p>ИСТОРИЯ • СТИЛЬ • НАСЛЕДИЕ</p>
+
     <h1>МИР<br>МОДНЫХ ДОМОВ</h1>
+
     <p>Путешествие в историю великих брендов</p>
+
     <div class="cover-line"></div>
+
     <p class="cover-note">FASHION EDITORIAL — 2026</p>
   </header>
 
   <main>
 
+    <!-- ВВЕДЕНИЕ -->
+
     <section class="intro">
       <p class="number">ВВЕДЕНИЕ</p>
+
       <h2>Больше, чем просто мода</h2>
+
       <p>
         Модные дома — это не только одежда и аксессуары.
         Это история искусства, культуры, смелых идей и людей,
@@ -69,110 +51,221 @@ function showYear(year) {
       </p>
     </section>
 
-<section class="timeline" id="timeline">
-  <p class="number">ИСТОРИЯ МОДЫ</p>
-  <h2>Путешествие<br>во времени</h2>
-  <p>Пять дат, которые изменили историю моды.</p>
+    <!-- ХРОНОЛОГИЯ -->
 
-  <div class="timeline-buttons">
-    <button onclick="showYear(1854)">1854</button>
-    <button onclick="showYear(1910)">1910</button>
-    <button onclick="showYear(1913)">1913</button>
-    <button onclick="showYear(1921)">1921</button>
-    <button onclick="showYear(1946)">1946</button>
-  </div>
+    <section class="timeline" id="timeline">
 
-  <div class="timeline-card">
-    <h3 id="year-title">1854 — Louis Vuitton</h3>
-    <p id="year-text">
-      В Париже появляется дом Louis Vuitton,
-      начавший свою историю с дорожных сундуков.
-    </p>
-  </div>
-</section>
-    <section id="chanel">
-      <p class="number">01 — PARIS</p>
-      <h2>CHANEL</h2>
-      <img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?w=1200"
-           alt="Модная коллекция">
-      <p>
-        Модный дом Chanel был основан Габриэль Шанель в 1910 году.
-        Бренд изменил представление о женской одежде, сделав
-        элегантность и простоту частью повседневного стиля.
-      </p>
-      <p class="fact">Год основания — 1910</p>
+      <p class="number">ИСТОРИЯ МОДЫ</p>
+
+      <h2>Путешествие<br>во времени</h2>
+
+      <p>Пять дат, которые изменили историю моды.</p>
+
+      <div class="timeline-buttons">
+        <button onclick="showYear(1854)">1854</button>
+        <button onclick="showYear(1910)">1910</button>
+        <button onclick="showYear(1913)">1913</button>
+        <button onclick="showYear(1921)">1921</button>
+        <button onclick="showYear(1946)">1946</button>
+      </div>
+
+      <div class="timeline-card">
+        <h3 id="year-title">1854 — Louis Vuitton</h3>
+
+        <p id="year-text">
+          В Париже появляется дом Louis Vuitton,
+          начавший свою историю с дорожных сундуков.
+        </p>
+      </div>
+
     </section>
+
+    <!-- CHANEL -->
+
+    <section id="chanel">
+
+      <p class="number">01 — PARIS</p>
+
+      <h2>CHANEL</h2>
+
+      <img
+        src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?w=1200"
+        alt="Модная коллекция"
+      >
+
+      <p>
+        Модный дом Chanel был основан Габриэль Шанель
+        в 1910 году. Бренд изменил представление о женской
+        одежде, сделав элегантность и простоту частью
+        повседневного стиля.
+      </p>
+
+      <p class="fact">Год основания — 1910</p>
+
+    </section>
+
+    <!-- DIOR -->
 
     <section id="dior">
+
       <p class="number">02 — PARIS</p>
+
       <h2>DIOR</h2>
-      <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1200"
-           alt="Высокая мода">
+
+      <img
+        src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1200"
+        alt="Высокая мода"
+      >
+
       <p>
         Кристиан Диор основал свой модный дом в 1946 году.
-        Его коллекции стали символом послевоенного обновления моды
-        и возвращения выразительного женственного силуэта.
+        Его коллекции стали символом послевоенного
+        обновления моды и возвращения выразительного
+        силуэта.
       </p>
+
       <p class="fact">Год основания — 1946</p>
+
     </section>
 
+    <!-- GUCCI -->
+
     <section id="gucci">
+
       <p class="number">03 — FLORENCE</p>
+
       <h2>GUCCI</h2>
-      <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=1200"
-           alt="Итальянская мода">
+
+      <img
+        src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=1200"
+        alt="Итальянская мода"
+      >
+
       <p>
         Gucci появился во Флоренции в 1921 году.
         Сначала бренд был связан с изделиями из кожи
         и путешествиями, а затем стал одним из известных
         домов итальянской моды.
       </p>
+
       <p class="fact">Год основания — 1921</p>
+
     </section>
+
+    <!-- PRADA -->
 
     <section id="prada">
+
       <p class="number">04 — MILAN</p>
+
       <h2>PRADA</h2>
-      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200"
-           alt="Современная мода">
+
+      <img
+        src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200"
+        alt="Современная мода"
+      >
+
       <p>
         История Prada началась в Милане в 1913 году.
-        Дом известен экспериментальным подходом к материалам,
-        форме и современному дизайну.
+        Дом известен экспериментальным подходом
+        к материалам, форме и современному дизайну.
       </p>
+
       <p class="fact">Год основания — 1913</p>
+
     </section>
 
+    <!-- LOUIS VUITTON -->
+
     <section id="louis-vuitton">
+
       <p class="number">05 — PARIS</p>
+
       <h2>LOUIS VUITTON</h2>
-      <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200"
-           alt="Мода и аксессуары">
+
+      <img
+        src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200"
+        alt="Мода и аксессуары"
+      >
+
       <p>
         Louis Vuitton был основан в Париже в 1854 году.
         Его история началась с создания дорожных сундуков
         и изделий для путешествий.
       </p>
+
       <p class="fact">Год основания — 1854</p>
+
     </section>
 
+    <!-- ЗАКЛЮЧЕНИЕ -->
+
     <section class="conclusion">
+
       <p class="number">ЗАКЛЮЧЕНИЕ</p>
+
       <h2>Наследие, которое продолжается</h2>
+
       <p>
         Каждый модный дом имеет собственную историю,
         эстетику и философию. Вместе они формируют
         удивительный мир моды, который постоянно меняется,
         сохраняя связь со своим прошлым.
       </p>
+
     </section>
 
   </main>
+
+  <!-- ПОДВАЛ -->
 
   <footer>
     <p>FASHION EDITORIAL</p>
     <p>ИСТОРИЯ МОДЫ — 2026</p>
   </footer>
+
+  <!-- ИНТЕРАКТИВНАЯ ХРОНОЛОГИЯ -->
+
+  <script>
+    function showYear(year) {
+
+      const events = {
+
+        1854: {
+          title: "1854 — Louis Vuitton",
+          text: "В Париже появляется дом Louis Vuitton, начавший свою историю с дорожных сундуков."
+        },
+
+        1910: {
+          title: "1910 — Chanel",
+          text: "Габриэль Шанель открывает свой первый магазин шляп в Париже."
+        },
+
+        1913: {
+          title: "1913 — Prada",
+          text: "Марио Прада открывает магазин кожаных изделий в Милане."
+        },
+
+        1921: {
+          title: "1921 — Gucci",
+          text: "Гуччио Гуччи основывает свой модный дом во Флоренции."
+        },
+
+        1946: {
+          title: "1946 — Dior",
+          text: "Кристиан Диор основывает собственный модный дом в Париже."
+        }
+
+      };
+
+      document.getElementById("year-title").textContent =
+        events[year].title;
+
+      document.getElementById("year-text").textContent =
+        events[year].text;
+
+    }
+  </script>
 
 </body>
 </html>
