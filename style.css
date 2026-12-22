@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f3eee7;
+  color: #24211f;
+  font-family: Georgia, serif;
+  line-height: 1.7;
+}
+
+body > h1 {
+  background: #29211f;
+  color: #f3eee7;
+  padding: 100px 30px 25px;
+  font-size: clamp(42px, 8vw, 90px);
+  text-align: center;
+  letter-spacing: 5px;
+}
+
+body > p {
+  text-align: center;
+  padding: 30px;
+  font-size: 20px;
+}
