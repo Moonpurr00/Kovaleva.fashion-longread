@@ -186,6 +186,45 @@ footer p {
     padding: 60px 0;
   }
 
+.timeline {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.timeline-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 35px 0;
+}
+
+.timeline-buttons button {
+  background: #762f39;
+  color: #fff;
+  border: none;
+  padding: 14px 22px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.timeline-buttons button:hover {
+  background: #29211f;
+}
+
+.timeline-card {
+  background: #e7ded3;
+  padding: 35px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.timeline-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
   section img {
     height: 260px;
   }
